@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+- `requirements.txt`: pin `requests==2.32.3` to resolve install conflict with `pywaybackup`
 
 ## [1.0.0] - 2026-09-24
 
