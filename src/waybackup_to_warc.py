@@ -226,7 +226,7 @@ def combine_csv_files(input_directory, output_file):
     This is used to aggregate the multiple CSV files constructed when downloading content from the Internet Archive into one for further processing into WARC files.
     """
     # Find all CSV files in the directory
-    csv_files = glob.glob(os.path.join(input_directory, "*.csv"))
+    csv_files = sorted(glob.glob(os.path.join(input_directory, "*.csv")))
     
     if not csv_files:
         logger.error(f"No CSV files found in directory: {input_directory}")
